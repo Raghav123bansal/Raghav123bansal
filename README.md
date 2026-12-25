@@ -1,48 +1,91 @@
-<h1 align="center">Hi, I'm Raghav Bansal 👋</h1>
+<div align="center">
 
-<p align="center">
-  B.Tech student (3rd year) building full-stack web apps and learning by shipping real projects.
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:2563eb,100:0891b2&height=190&section=header&text=Raghav%20Bansal&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20B.Tech%20CSE%20%40%20SRM&descAlignY=60&descSize=17" width="100%" alt="Raghav Bansal" />
 
-- 🌱 Currently learning **Data Structures & Algorithms** and full-stack development
-- 🔭 Building projects with **React, TypeScript and Node.js**
-- 🌍 Open to **open-source collaboration** and internship opportunities
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=640&lines=I+build+full-stack+web+apps+%F0%9F%9A%80;React+%2B+TypeScript+%2B+Node.js;Learning+DSA+in+Java;Open+to+internship+opportunities" alt="Typing intro" />
+
+<br>
+
+<a href="https://linkedin.com/in/raghav-bansal-74701b35b"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:bansal.raghav.552@gmail.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://hazri-student-portal.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Hazri-16A34A?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo" /></a>
+<img src="https://komarev.com/ghpvc/?username=Raghav123bansal&label=Profile%20views&color=2563eb&style=for-the-badge" alt="Profile views" />
+
+</div>
+
+## 👋 About me
+
+🎓 Third-year **B.Tech CSE** student at **SRM Institute of Science and Technology** (CGPA **8.4**), based in Ghaziabad, India.
+
+💻 I build **full-stack web applications** and learn by shipping real projects — frontend, backend, database, deployment, even an Android app.
+
+- 🌱 Currently learning **Data Structures & Algorithms in Java** and going deeper into full-stack development
+- 🔭 Building with **React, TypeScript and Node.js**
+- 🌍 Open to **internship opportunities** and open-source collaboration
 - 🐛 Fun fact: I don't find bugs. They find me.
 
-## 🚀 Featured project
+## 🚀 Featured project — Hazri, Smart Attendance Portal
 
-### [Hazri — Smart Attendance Portal](https://github.com/Raghav123bansal/hazri-student-portal)
-**[Live demo](https://hazri-student-portal.vercel.app/)** — click *Try the demo*, no account needed.
+<div align="center">
+<a href="https://hazri-student-portal.vercel.app/">
+<img src="https://raw.githubusercontent.com/Raghav123bansal/hazri-student-portal/main/docs/screenshots/dashboard-guest.png" width="85%" alt="Hazri dashboard" />
+</a>
+</div>
 
-A full-stack college attendance portal with hour-wise tracking, a 75% attendance planner, marks & grades, proxy-resistant QR check-in, faculty analytics, and an Android app built with Capacitor.
+A full-stack college attendance portal for **students, faculty and admins** — built, deployed, and open for anyone to try:
+
+- 📅 **Hour-wise attendance** tracking with a semester heatmap
+- 🎯 **75% planner** — exactly how many classes you can skip, or must attend to recover
+- 📊 **Marks & grades** with class average, rank and projected SGPA
+- 🔐 **Proxy-resistant QR check-in** — rotating codes, geofence and device-binding checks
+- 👩‍🏫 **Faculty analytics** and live QR sessions
+- 📱 **Android app** packaged with Capacitor
+
+<div align="center">
+
+<a href="https://hazri-student-portal.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20Try%20the%20Live%20Demo-No%20account%20needed-16A34A?style=for-the-badge" alt="Try the live demo" /></a>
+<a href="https://github.com/Raghav123bansal/hazri-student-portal"><img src="https://img.shields.io/badge/View%20the%20Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the code" /></a>
 
 `React` · `TypeScript` · `Node.js` · `Tailwind CSS` · `Vercel` · `Capacitor`
 
-## 🌐 Connect with me
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/raghav-bansal-74701b35b)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bansal.raghav.552@gmail.com)
+## 🛠️ More projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| **ParkEzy** — Smart Parking Platform | Connects drivers with available parking spaces; host mode lets users list unused spaces and earn from them | HTML · CSS · JavaScript · Bootstrap |
+| [**Personal Portfolio**](https://github.com/Raghav123bansal/Raghav-portfolio) | Responsive portfolio website showcasing my projects and skills | HTML · CSS · JavaScript |
+| **Library Management System** | Book search, issue/return tracking and database management | Database management |
 
 ## 💻 Tech stack
 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+<div align="center">
+<img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,tailwind,html,css,java,py,mysql,supabase,git,github,vercel,vscode&perline=8" alt="Tech stack" />
+</div>
+
+## 🏆 Certifications & achievement
+
+- ☕ **Java Developer** — HackerRank
+- 📈 **Data Analytics Job Simulation** — Deloitte
+- 🤖 **AI Tools Workshop** — be10x
+- 🥇 **Science Showdown, Vigyan Sangam** — Merit Certificate and cash prize for “Proactive Industrial Emission Purification System”
 
 ## 📊 GitHub stats
 
-![](https://github-readme-stats.shion.dev/api?username=Raghav123bansal&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
+<div align="center">
 
-![](https://streak-stats.demolab.com/?user=Raghav123bansal&theme=radical&hide_border=false)
+<img src="https://github-readme-stats.shion.dev/api?username=Raghav123bansal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Raghav123bansal&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Raghav123bansal&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://streak-stats.demolab.com/?user=Raghav123bansal&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+</div>
+
+<div align="center">
+
+### 🤝 Let's connect — I'm open to internships and collaborations!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:2563eb,100:6d28d9&height=110&section=footer" width="100%" alt="" />
+
+</div>
