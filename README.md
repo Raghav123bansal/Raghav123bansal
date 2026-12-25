@@ -75,8 +75,10 @@ A full-stack college attendance portal for **students, faculty and admins** — 
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=Raghav123bansal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Raghav123bansal&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Raghav123bansal&theme=tokyonight" alt="GitHub profile details" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Raghav123bansal&theme=tokyonight" height="165" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Raghav123bansal&theme=tokyonight" height="165" alt="Most commit language" />
 
 <img src="https://streak-stats.demolab.com/?user=Raghav123bansal&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
