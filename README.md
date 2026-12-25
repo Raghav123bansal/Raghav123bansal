@@ -85,6 +85,10 @@ A full-stack college attendance portal for **students, faculty and admins** — 
 </div>
 
 <div align="center">
+<img src="https://raw.githubusercontent.com/Raghav123bansal/Raghav123bansal/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+</div>
+
+<div align="center">
 
 ### 🤝 Let's connect — I'm open to internships and collaborations!
 
